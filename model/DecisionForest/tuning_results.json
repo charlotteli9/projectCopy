@@ -1,0 +1,975 @@
+{
+  "best_params": {
+    "bootstrap": true,
+    "class_weight": null,
+    "criterion": "entropy",
+    "max_depth": null,
+    "max_features": "log2",
+    "min_samples_leaf": 2,
+    "min_samples_split": 14,
+    "n_estimators": 450
+  },
+  "best_cv_score": 1.0,
+  "all_results": [
+    {
+      "rank": 1,
+      "mean_cv_score": 1.0,
+      "std_cv_score": 0.0,
+      "mean_train_score": 1.0,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": null,
+        "max_features": "log2",
+        "min_samples_leaf": 2,
+        "min_samples_split": 14,
+        "n_estimators": 450
+      }
+    },
+    {
+      "rank": 2,
+      "mean_cv_score": 0.9999558401413114,
+      "std_cv_score": 8.831971737688349e-05,
+      "mean_train_score": 0.9999668831527014,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 20,
+        "max_features": "log2",
+        "min_samples_leaf": 11,
+        "min_samples_split": 33,
+        "n_estimators": 574
+      }
+    },
+    {
+      "rank": 3,
+      "mean_cv_score": 0.9999116900309364,
+      "std_cv_score": 0.00010815718280183059,
+      "mean_train_score": 0.9999668837620046,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 7,
+        "min_samples_split": 29,
+        "n_estimators": 290
+      }
+    },
+    {
+      "rank": 4,
+      "mean_cv_score": 0.9999116802826231,
+      "std_cv_score": 0.00017663943475381138,
+      "mean_train_score": 0.9999668831527014,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": null,
+        "max_features": "log2",
+        "min_samples_leaf": 12,
+        "min_samples_split": 5,
+        "n_estimators": 362
+      }
+    },
+    {
+      "rank": 4,
+      "mean_cv_score": 0.9999116802826231,
+      "std_cv_score": 0.00010816912090009267,
+      "mean_train_score": 0.9999889612540015,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 0.5,
+        "min_samples_leaf": 4,
+        "min_samples_split": 7,
+        "n_estimators": 387
+      }
+    },
+    {
+      "rank": 6,
+      "mean_cv_score": 0.9998675204239348,
+      "std_cv_score": 0.00017663943475380582,
+      "mean_train_score": 0.9999558437973999,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": null,
+        "max_features": "log2",
+        "min_samples_leaf": 13,
+        "min_samples_split": 18,
+        "n_estimators": 402
+      }
+    },
+    {
+      "rank": 6,
+      "mean_cv_score": 0.9998675204239348,
+      "std_cv_score": 0.00017663943475380582,
+      "mean_train_score": 0.9999889612540016,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 15,
+        "max_features": "sqrt",
+        "min_samples_leaf": 9,
+        "min_samples_split": 18,
+        "n_estimators": 472
+      }
+    },
+    {
+      "rank": 6,
+      "mean_cv_score": 0.9998675204239348,
+      "std_cv_score": 0.00017663943475380582,
+      "mean_train_score": 0.9999558437973999,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 0.3,
+        "min_samples_leaf": 7,
+        "min_samples_split": 12,
+        "n_estimators": 117
+      }
+    },
+    {
+      "rank": 6,
+      "mean_cv_score": 0.9998675204239348,
+      "std_cv_score": 0.00017663943475380582,
+      "mean_train_score": 0.9999227275594043,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 20,
+        "max_features": "sqrt",
+        "min_samples_leaf": 8,
+        "min_samples_split": 37,
+        "n_estimators": 397
+      }
+    },
+    {
+      "rank": 6,
+      "mean_cv_score": 0.9998675204239348,
+      "std_cv_score": 0.00017663943475380582,
+      "mean_train_score": 0.9999889612540015,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": "log2",
+        "min_samples_leaf": 9,
+        "min_samples_split": 6,
+        "n_estimators": 306
+      }
+    },
+    {
+      "rank": 11,
+      "mean_cv_score": 0.9998233800618725,
+      "std_cv_score": 0.00016519979894864033,
+      "mean_train_score": 0.9999558437973999,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 15,
+        "max_features": "log2",
+        "min_samples_leaf": 12,
+        "min_samples_split": 4,
+        "n_estimators": 195
+      }
+    },
+    {
+      "rank": 12,
+      "mean_cv_score": 0.9997350408478693,
+      "std_cv_score": 0.0002574940116955196,
+      "mean_train_score": 0.9999448050514014,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 6,
+        "min_samples_split": 18,
+        "n_estimators": 287
+      }
+    },
+    {
+      "rank": 13,
+      "mean_cv_score": 0.9996467308788055,
+      "std_cv_score": 0.00035875998824319225,
+      "mean_train_score": 0.9999006494581044,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 20,
+        "max_features": 0.3,
+        "min_samples_leaf": 8,
+        "min_samples_split": 32,
+        "n_estimators": 472
+      }
+    },
+    {
+      "rank": 14,
+      "mean_cv_score": 0.9995584599029945,
+      "std_cv_score": 0.000279229819551325,
+      "mean_train_score": 0.9998344163728105,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": 0.3,
+        "min_samples_leaf": 6,
+        "min_samples_split": 16,
+        "n_estimators": 538
+      }
+    },
+    {
+      "rank": 15,
+      "mean_cv_score": 0.9995584501546813,
+      "std_cv_score": 0.00036942711076665054,
+      "mean_train_score": 0.9997681802410006,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": "log2",
+        "min_samples_leaf": 2,
+        "min_samples_split": 8,
+        "n_estimators": 402
+      }
+    },
+    {
+      "rank": 16,
+      "mean_cv_score": 0.9995142610510535,
+      "std_cv_score": 0.0004281577809773381,
+      "mean_train_score": 0.9997350646123083,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 15,
+        "max_features": 0.3,
+        "min_samples_leaf": 12,
+        "min_samples_split": 39,
+        "n_estimators": 212
+      }
+    },
+    {
+      "rank": 16,
+      "mean_cv_score": 0.9995142610510535,
+      "std_cv_score": 0.0003798797366159676,
+      "mean_train_score": 0.9997681814596069,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": null,
+        "max_features": 0.3,
+        "min_samples_leaf": 15,
+        "min_samples_split": 24,
+        "n_estimators": 228
+      }
+    },
+    {
+      "rank": 18,
+      "mean_cv_score": 0.9994259998235556,
+      "std_cv_score": 0.0003303761505514527,
+      "mean_train_score": 0.9996577909531064,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": 0.3,
+        "min_samples_leaf": 11,
+        "min_samples_split": 6,
+        "n_estimators": 430
+      }
+    },
+    {
+      "rank": 19,
+      "mean_cv_score": 0.9994259510819896,
+      "std_cv_score": 0.00040951537929424515,
+      "mean_train_score": 0.9996246765430206,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 0.3,
+        "min_samples_leaf": 13,
+        "min_samples_split": 41,
+        "n_estimators": 582
+      }
+    },
+    {
+      "rank": 20,
+      "mean_cv_score": 0.9992934910025506,
+      "std_cv_score": 0.00037987180955536523,
+      "mean_train_score": 0.9997792208149084,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": 0.5,
+        "min_samples_leaf": 2,
+        "min_samples_split": 5,
+        "n_estimators": 326
+      }
+    },
+    {
+      "rank": 21,
+      "mean_cv_score": 0.9991610504197379,
+      "std_cv_score": 0.0006459004270184796,
+      "mean_train_score": 0.9996025953952046,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 20,
+        "max_features": 0.5,
+        "min_samples_leaf": 7,
+        "min_samples_split": 31,
+        "n_estimators": 277
+      }
+    },
+    {
+      "rank": 22,
+      "mean_cv_score": 0.9991168710644232,
+      "std_cv_score": 0.0003122780455226074,
+      "mean_train_score": 0.9994480517326197,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": 0.5,
+        "min_samples_leaf": 17,
+        "min_samples_split": 33,
+        "n_estimators": 419
+      }
+    },
+    {
+      "rank": 23,
+      "mean_cv_score": 0.9991168613161101,
+      "std_cv_score": 0.0003122849362623796,
+      "mean_train_score": 0.9994701298339199,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": 0.5,
+        "min_samples_leaf": 13,
+        "min_samples_split": 43,
+        "n_estimators": 205
+      }
+    },
+    {
+      "rank": 24,
+      "mean_cv_score": 0.9990727112057348,
+      "std_cv_score": 0.0004281678429613682,
+      "mean_train_score": 0.9996688284804984,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": 0.5,
+        "min_samples_leaf": 3,
+        "min_samples_split": 14,
+        "n_estimators": 496
+      }
+    },
+    {
+      "rank": 25,
+      "mean_cv_score": 0.9990285708436726,
+      "std_cv_score": 0.0004094933159505089,
+      "mean_train_score": 0.9995694779386028,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": "log2",
+        "min_samples_leaf": 11,
+        "min_samples_split": 31,
+        "n_estimators": 476
+      }
+    },
+    {
+      "rank": 26,
+      "mean_cv_score": 0.998984401236671,
+      "std_cv_score": 0.0007065479997807064,
+      "mean_train_score": 0.9995032472905215,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 9,
+        "min_samples_split": 10,
+        "n_estimators": 597
+      }
+    },
+    {
+      "rank": 27,
+      "mean_cv_score": 0.9989402706229221,
+      "std_cv_score": 0.0004714425902818957,
+      "mean_train_score": 0.9992383131214364,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 20,
+        "max_features": 0.3,
+        "min_samples_leaf": 18,
+        "min_samples_split": 5,
+        "n_estimators": 383
+      }
+    },
+    {
+      "rank": 28,
+      "mean_cv_score": 0.9989402218813563,
+      "std_cv_score": 0.0007038009056629874,
+      "mean_train_score": 0.9994811679706151,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 15,
+        "max_features": 0.5,
+        "min_samples_leaf": 15,
+        "min_samples_split": 47,
+        "n_estimators": 133
+      }
+    },
+    {
+      "rank": 29,
+      "mean_cv_score": 0.9988961107642336,
+      "std_cv_score": 0.0004631246393464459,
+      "mean_train_score": 0.999348698144208,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": null,
+        "max_features": 0.5,
+        "min_samples_leaf": 11,
+        "min_samples_split": 39,
+        "n_estimators": 347
+      }
+    },
+    {
+      "rank": 30,
+      "mean_cv_score": 0.9984987110292902,
+      "std_cv_score": 0.0007441518040668154,
+      "mean_train_score": 0.9992714281408255,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 15,
+        "max_features": 0.5,
+        "min_samples_leaf": 4,
+        "min_samples_split": 23,
+        "n_estimators": 438
+      }
+    },
+    {
+      "rank": 31,
+      "mean_cv_score": 0.9981012528044678,
+      "std_cv_score": 0.0008676700629601818,
+      "mean_train_score": 0.9986642879713624,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": "log2",
+        "min_samples_leaf": 13,
+        "min_samples_split": 28,
+        "n_estimators": 306
+      }
+    },
+    {
+      "rank": 32,
+      "mean_cv_score": 0.9979688317182817,
+      "std_cv_score": 0.0006150120116276911,
+      "mean_train_score": 0.9986201293315494,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": 0.3,
+        "min_samples_leaf": 15,
+        "min_samples_split": 43,
+        "n_estimators": 250
+      }
+    },
+    {
+      "rank": 33,
+      "mean_cv_score": 0.9976597224557755,
+      "std_cv_score": 0.0010411501213209364,
+      "mean_train_score": 0.9985428520165283,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 19,
+        "min_samples_split": 48,
+        "n_estimators": 104
+      }
+    },
+    {
+      "rank": 34,
+      "mean_cv_score": 0.9952312421739323,
+      "std_cv_score": 0.001139200357819067,
+      "mean_train_score": 0.9964123216387517,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": "log2",
+        "min_samples_leaf": 2,
+        "min_samples_split": 33,
+        "n_estimators": 479
+      }
+    },
+    {
+      "rank": 35,
+      "mean_cv_score": 0.9942156044173507,
+      "std_cv_score": 0.0009712937705945694,
+      "mean_train_score": 0.9953856981538898,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 14,
+        "min_samples_split": 35,
+        "n_estimators": 575
+      }
+    },
+    {
+      "rank": 36,
+      "mean_cv_score": 0.9928908671465762,
+      "std_cv_score": 0.0007311715995011026,
+      "mean_train_score": 0.9945798727425187,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": "log2",
+        "min_samples_leaf": 13,
+        "min_samples_split": 2,
+        "n_estimators": 107
+      }
+    },
+    {
+      "rank": 37,
+      "mean_cv_score": 0.9927143154466409,
+      "std_cv_score": 0.0010162512449474873,
+      "mean_train_score": 0.9945467394440339,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 15,
+        "min_samples_split": 15,
+        "n_estimators": 232
+      }
+    },
+    {
+      "rank": 38,
+      "mean_cv_score": 0.9921845043738244,
+      "std_cv_score": 0.0010771587931932894,
+      "mean_train_score": 0.9939837506027456,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": 0.3,
+        "min_samples_leaf": 9,
+        "min_samples_split": 35,
+        "n_estimators": 317
+      }
+    },
+    {
+      "rank": 39,
+      "mean_cv_score": 0.9901533653370456,
+      "std_cv_score": 0.0016489029052132453,
+      "mean_train_score": 0.9928688086196514,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": 0.3,
+        "min_samples_leaf": 17,
+        "min_samples_split": 2,
+        "n_estimators": 186
+      }
+    },
+    {
+      "rank": 40,
+      "mean_cv_score": 0.9735063561438988,
+      "std_cv_score": 0.0010651135568399347,
+      "mean_train_score": 0.9757584226890179,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": "log2",
+        "min_samples_leaf": 8,
+        "min_samples_split": 27,
+        "n_estimators": 493
+      }
+    },
+    {
+      "rank": 41,
+      "mean_cv_score": 0.9705038951822373,
+      "std_cv_score": 0.002274804542310183,
+      "mean_train_score": 0.9731421229011705,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": 0.3,
+        "min_samples_leaf": 9,
+        "min_samples_split": 21,
+        "n_estimators": 362
+      }
+    },
+    {
+      "rank": 42,
+      "mean_cv_score": 0.9698854719426487,
+      "std_cv_score": 0.004165976223868057,
+      "mean_train_score": 0.9743896066084489,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 13,
+        "min_samples_split": 15,
+        "n_estimators": 190
+      }
+    },
+    {
+      "rank": 43,
+      "mean_cv_score": 0.9684724734443764,
+      "std_cv_score": 0.004022809397746739,
+      "mean_train_score": 0.9725350521922721,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 10,
+        "max_features": "log2",
+        "min_samples_leaf": 11,
+        "min_samples_split": 14,
+        "n_estimators": 540
+      }
+    },
+    {
+      "rank": 44,
+      "mean_cv_score": 0.9663089718112902,
+      "std_cv_score": 0.0030265046486955467,
+      "mean_train_score": 0.9681966672053516,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10,
+        "min_samples_split": 45,
+        "n_estimators": 356
+      }
+    },
+    {
+      "rank": 45,
+      "mean_cv_score": 0.964277823026198,
+      "std_cv_score": 0.004799860185069325,
+      "mean_train_score": 0.9668609618790491,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 18,
+        "min_samples_split": 15,
+        "n_estimators": 385
+      }
+    },
+    {
+      "rank": 46,
+      "mean_cv_score": 0.9593323380305581,
+      "std_cv_score": 0.00585761985653852,
+      "mean_train_score": 0.9632512109002296,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 16,
+        "min_samples_split": 28,
+        "n_estimators": 525
+      }
+    },
+    {
+      "rank": 47,
+      "mean_cv_score": 0.9571687096694006,
+      "std_cv_score": 0.004100004273620788,
+      "mean_train_score": 0.961716792913375,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 14,
+        "min_samples_split": 41,
+        "n_estimators": 281
+      }
+    },
+    {
+      "rank": 48,
+      "mean_cv_score": 0.9435687112291307,
+      "std_cv_score": 0.004932114221549742,
+      "mean_train_score": 0.947940134474312,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 11,
+        "min_samples_split": 12,
+        "n_estimators": 427
+      }
+    },
+    {
+      "rank": 49,
+      "mean_cv_score": 0.9259064639602425,
+      "std_cv_score": 0.0041969621911638055,
+      "mean_train_score": 0.9320882070201197,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 6,
+        "min_samples_split": 6,
+        "n_estimators": 594
+      }
+    },
+    {
+      "rank": 50,
+      "mean_cv_score": 0.9224182932945741,
+      "std_cv_score": 0.004104707452327597,
+      "mean_train_score": 0.9272310192503678,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 8,
+        "min_samples_split": 36,
+        "n_estimators": 589
+      }
+    },
+    {
+      "rank": 51,
+      "mean_cv_score": 0.912659617661409,
+      "std_cv_score": 0.003396717753224879,
+      "mean_train_score": 0.9182342414101792,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": 0.3,
+        "min_samples_leaf": 17,
+        "min_samples_split": 45,
+        "n_estimators": 589
+      }
+    },
+    {
+      "rank": 52,
+      "mean_cv_score": 0.8995453581700856,
+      "std_cv_score": 0.002755188639631068,
+      "mean_train_score": 0.9062569290340242,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 13,
+        "min_samples_split": 40,
+        "n_estimators": 446
+      }
+    },
+    {
+      "rank": 53,
+      "mean_cv_score": 0.8957038988865964,
+      "std_cv_score": 0.0037666923992266538,
+      "mean_train_score": 0.9010465117504761,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": "log2",
+        "min_samples_leaf": 15,
+        "min_samples_split": 11,
+        "n_estimators": 182
+      }
+    },
+    {
+      "rank": 54,
+      "mean_cv_score": 0.7046850198158836,
+      "std_cv_score": 0.008423178327430276,
+      "mean_train_score": 0.7102927608632468,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "max_features": 0.3,
+        "min_samples_leaf": 19,
+        "min_samples_split": 41,
+        "n_estimators": 566
+      }
+    },
+    {
+      "rank": 55,
+      "mean_cv_score": 0.7038901911010573,
+      "std_cv_score": 0.008368838427378972,
+      "mean_train_score": 0.7094979778536932,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "max_features": 0.3,
+        "min_samples_leaf": 19,
+        "min_samples_split": 37,
+        "n_estimators": 276
+      }
+    },
+    {
+      "rank": 56,
+      "mean_cv_score": 0.6910409687483703,
+      "std_cv_score": 0.010098680299705278,
+      "mean_train_score": 0.697906999043266,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 5,
+        "max_features": 0.3,
+        "min_samples_leaf": 8,
+        "min_samples_split": 7,
+        "n_estimators": 126
+      }
+    },
+    {
+      "rank": 57,
+      "mean_cv_score": 0.6861838132184201,
+      "std_cv_score": 0.005549989081925336,
+      "mean_train_score": 0.6930940412018011,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 5,
+        "max_features": 0.3,
+        "min_samples_leaf": 3,
+        "min_samples_split": 17,
+        "n_estimators": 400
+      }
+    },
+    {
+      "rank": 58,
+      "mean_cv_score": 0.6827397244249348,
+      "std_cv_score": 0.004826172759439036,
+      "mean_train_score": 0.6885900896481806,
+      "params": {
+        "bootstrap": true,
+        "class_weight": null,
+        "criterion": "entropy",
+        "max_depth": 5,
+        "max_features": "log2",
+        "min_samples_leaf": 18,
+        "min_samples_split": 19,
+        "n_estimators": 408
+      }
+    },
+    {
+      "rank": 59,
+      "mean_cv_score": 0.6485185732173869,
+      "std_cv_score": 0.001462732893305907,
+      "mean_train_score": 0.654987481469795,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 5,
+        "max_features": "log2",
+        "min_samples_leaf": 4,
+        "min_samples_split": 25,
+        "n_estimators": 460
+      }
+    },
+    {
+      "rank": 60,
+      "mean_cv_score": 0.6430869593402732,
+      "std_cv_score": 0.005799728846507047,
+      "mean_train_score": 0.6477901179344723,
+      "params": {
+        "bootstrap": true,
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 5,
+        "max_features": "log2",
+        "min_samples_leaf": 9,
+        "min_samples_split": 2,
+        "n_estimators": 251
+      }
+    }
+  ]
+}

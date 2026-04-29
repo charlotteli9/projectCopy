@@ -1,0 +1,670 @@
+{
+  "best_params": {
+    "logistic__C": 1.7444777119716253,
+    "logistic__class_weight": null,
+    "logistic__penalty": "l2"
+  },
+  "best_cv_score": 0.623128594385849,
+  "all_results": [
+    {
+      "rank": 1,
+      "mean_cv_score": 0.623128594385849,
+      "std_cv_score": 0.003120214677873103,
+      "mean_train_score": 0.6275996744931723,
+      "params": {
+        "logistic__C": 1.7444777119716253,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 2,
+      "mean_cv_score": 0.6229519841960347,
+      "std_cv_score": 0.0029096750056125564,
+      "mean_train_score": 0.6275334407985752,
+      "params": {
+        "logistic__C": 1.619132808776851,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 3,
+      "mean_cv_score": 0.6228636059887787,
+      "std_cv_score": 0.0036672741924026657,
+      "mean_train_score": 0.6282399150587474,
+      "params": {
+        "logistic__C": 5.840984068715664,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 4,
+      "mean_cv_score": 0.6228196800896064,
+      "std_cv_score": 0.002646007367455322,
+      "mean_train_score": 0.6272905627958749,
+      "params": {
+        "logistic__C": 0.6724917717088215,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 5,
+      "mean_cv_score": 0.6228194558784035,
+      "std_cv_score": 0.0034873777122116268,
+      "mean_train_score": 0.6282288757034459,
+      "params": {
+        "logistic__C": 6.720323470056251,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 6,
+      "mean_cv_score": 0.6226428066953364,
+      "std_cv_score": 0.003569654989007395,
+      "mean_train_score": 0.628129524552247,
+      "params": {
+        "logistic__C": 8.46964283103575,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 7,
+      "mean_cv_score": 0.6225103563642106,
+      "std_cv_score": 0.0033941947163024446,
+      "mean_train_score": 0.6280853695682531,
+      "params": {
+        "logistic__C": 13.925210951938647,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 8,
+      "mean_cv_score": 0.6224662257504617,
+      "std_cv_score": 0.0031764883507232017,
+      "mean_train_score": 0.6281074403579149,
+      "params": {
+        "logistic__C": 48.70518188470326,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 9,
+      "mean_cv_score": 0.6224662062538353,
+      "std_cv_score": 0.003334449664015598,
+      "mean_train_score": 0.6280412091005305,
+      "params": {
+        "logistic__C": 7.673278159408015,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 9,
+      "mean_cv_score": 0.6224662062538353,
+      "std_cv_score": 0.003334449664015598,
+      "mean_train_score": 0.6280412066633179,
+      "params": {
+        "logistic__C": 5.7969484905719035,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 11,
+      "mean_cv_score": 0.6222013153398969,
+      "std_cv_score": 0.0029946169818096074,
+      "mean_train_score": 0.6274671876062758,
+      "params": {
+        "logistic__C": 2.1722499361783814,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 12,
+      "mean_cv_score": 0.6204792953139371,
+      "std_cv_score": 0.0025640031911442892,
+      "mean_train_score": 0.6258003028395301,
+      "params": {
+        "logistic__C": 0.5946656197120764,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 13,
+      "mean_cv_score": 0.6177417935044065,
+      "std_cv_score": 0.002522210900324929,
+      "mean_train_score": 0.6236366854703117,
+      "params": {
+        "logistic__C": 0.18841200866151891,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 14,
+      "mean_cv_score": 0.6175651638179659,
+      "std_cv_score": 0.0025301368330659223,
+      "mean_train_score": 0.6232834395053292,
+      "params": {
+        "logistic__C": 0.17921526410982996,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 15,
+      "mean_cv_score": 0.6166819276509441,
+      "std_cv_score": 0.0022425017472849306,
+      "mean_train_score": 0.62310680738329,
+      "params": {
+        "logistic__C": 0.2050534286220233,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 16,
+      "mean_cv_score": 0.6143859366934794,
+      "std_cv_score": 0.004229807737863756,
+      "mean_train_score": 0.6181171522243438,
+      "params": {
+        "logistic__C": 0.14494675598125262,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 17,
+      "mean_cv_score": 0.6063939283606213,
+      "std_cv_score": 0.00366089154100023,
+      "mean_train_score": 0.6098820868534531,
+      "params": {
+        "logistic__C": 0.05263944200578672,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 18,
+      "mean_cv_score": 0.5802980059337982,
+      "std_cv_score": 0.005141588458336084,
+      "mean_train_score": 0.5835872461215612,
+      "params": {
+        "logistic__C": 0.006004900617281185,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 19,
+      "mean_cv_score": 0.5776485118956229,
+      "std_cv_score": 0.005555026897957508,
+      "mean_train_score": 0.579767758968771,
+      "params": {
+        "logistic__C": 0.028676824547900343,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 20,
+      "mean_cv_score": 0.5731004071382998,
+      "std_cv_score": 0.004130323764744248,
+      "mean_train_score": 0.5750099418479202,
+      "params": {
+        "logistic__C": 0.02528867099326859,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 21,
+      "mean_cv_score": 0.5711576463087769,
+      "std_cv_score": 0.0031547293817088826,
+      "mean_train_score": 0.5728904727603603,
+      "params": {
+        "logistic__C": 0.003120831990599427,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 22,
+      "mean_cv_score": 0.5711133402253907,
+      "std_cv_score": 0.0035216282925182156,
+      "mean_train_score": 0.5738287667795321,
+      "params": {
+        "logistic__C": 0.02432560826358722,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 23,
+      "mean_cv_score": 0.5601628553199226,
+      "std_cv_score": 0.004539664073714021,
+      "mean_train_score": 0.5622820099764502,
+      "params": {
+        "logistic__C": 0.0019006368801574448,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 24,
+      "mean_cv_score": 0.5600745258542326,
+      "std_cv_score": 0.004181911969297633,
+      "mean_train_score": 0.562193698180553,
+      "params": {
+        "logistic__C": 0.001890343482957113,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 25,
+      "mean_cv_score": 0.5562328521078534,
+      "std_cv_score": 0.0031349076842101644,
+      "mean_train_score": 0.5606592509471451,
+      "params": {
+        "logistic__C": 2.5086518212024536,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 26,
+      "mean_cv_score": 0.5560120820593507,
+      "std_cv_score": 0.00452827550582377,
+      "mean_train_score": 0.558252767151987,
+      "params": {
+        "logistic__C": 0.001260006695171203,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 27,
+      "mean_cv_score": 0.5556587154550245,
+      "std_cv_score": 0.0031429140454415617,
+      "mean_train_score": 0.5602508075963512,
+      "params": {
+        "logistic__C": 1.046311549974389,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 28,
+      "mean_cv_score": 0.5554380428896535,
+      "std_cv_score": 0.003312320745589218,
+      "mean_train_score": 0.55952223451857,
+      "params": {
+        "logistic__C": 1.8529190666183293,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 29,
+      "mean_cv_score": 0.5550405456715783,
+      "std_cv_score": 0.002247071686961982,
+      "mean_train_score": 0.5607806936043144,
+      "params": {
+        "logistic__C": 31.101290048741024,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 30,
+      "mean_cv_score": 0.5548638964885113,
+      "std_cv_score": 0.0023404254161077174,
+      "mean_train_score": 0.5608579654356067,
+      "params": {
+        "logistic__C": 65.69288918514583,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 31,
+      "mean_cv_score": 0.5548197366298229,
+      "std_cv_score": 0.0022744139975234587,
+      "mean_train_score": 0.5608138080144001,
+      "params": {
+        "logistic__C": 49.93871621736266,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 32,
+      "mean_cv_score": 0.5548197073848834,
+      "std_cv_score": 0.002134378502809636,
+      "mean_train_score": 0.5607917317410096,
+      "params": {
+        "logistic__C": 52.54692652574171,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 33,
+      "mean_cv_score": 0.5545548359675714,
+      "std_cv_score": 0.0038335627242910898,
+      "mean_train_score": 0.558959243240069,
+      "params": {
+        "logistic__C": 0.7141306245274188,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 34,
+      "mean_cv_score": 0.5538484342015668,
+      "std_cv_score": 0.003806771488555071,
+      "mean_train_score": 0.5583189783023659,
+      "params": {
+        "logistic__C": 1.3042340053544488,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 35,
+      "mean_cv_score": 0.5535834653011229,
+      "std_cv_score": 0.0040814976189468425,
+      "mean_train_score": 0.5579657286815642,
+      "params": {
+        "logistic__C": 1.142969126237044,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 36,
+      "mean_cv_score": 0.5499185284726293,
+      "std_cv_score": 0.005441402065213022,
+      "mean_train_score": 0.5513202695437915,
+      "params": {
+        "logistic__C": 0.0006809448374342027,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 37,
+      "mean_cv_score": 0.5390117939966963,
+      "std_cv_score": 0.0034479620655580145,
+      "mean_train_score": 0.5428202194316502,
+      "params": {
+        "logistic__C": 0.18521917683385838,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 38,
+      "mean_cv_score": 0.5318145558887855,
+      "std_cv_score": 0.005597955470720318,
+      "mean_train_score": 0.5326202310729969,
+      "params": {
+        "logistic__C": 0.00014813644812368236,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 39,
+      "mean_cv_score": 0.5288563522689442,
+      "std_cv_score": 0.005595789514490625,
+      "mean_train_score": 0.5293085305012579,
+      "params": {
+        "logistic__C": 0.003254086179174599,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 40,
+      "mean_cv_score": 0.5230715375088283,
+      "std_cv_score": 0.002401983414428652,
+      "mean_train_score": 0.525853338417603,
+      "params": {
+        "logistic__C": 0.048381938520727086,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 41,
+      "mean_cv_score": 0.5215264591153307,
+      "std_cv_score": 0.006909265926636091,
+      "mean_train_score": 0.5228727880397537,
+      "params": {
+        "logistic__C": 0.0026817502459581415,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 42,
+      "mean_cv_score": 0.5194067176600928,
+      "std_cv_score": 0.004483126102847894,
+      "mean_train_score": 0.523457823907879,
+      "params": {
+        "logistic__C": 0.0634561912799189,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 43,
+      "mean_cv_score": 0.5191861133329141,
+      "std_cv_score": 0.0069020720146352795,
+      "mean_train_score": 0.5196162897282515,
+      "params": {
+        "logistic__C": 0.002493891046138309,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 44,
+      "mean_cv_score": 0.5146821001960873,
+      "std_cv_score": 0.004320071666508183,
+      "mean_train_score": 0.5185013538381893,
+      "params": {
+        "logistic__C": 0.02591250623964083,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 45,
+      "mean_cv_score": 0.5083236264504881,
+      "std_cv_score": 0.005715730041327528,
+      "mean_train_score": 0.5109948463124997,
+      "params": {
+        "logistic__C": 0.014215636587590508,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 46,
+      "mean_cv_score": 0.5005965675214475,
+      "std_cv_score": 0.007511920844186954,
+      "mean_train_score": 0.5028811827754641,
+      "params": {
+        "logistic__C": 0.028949510885432624,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 47,
+      "mean_cv_score": 0.4936194073318038,
+      "std_cv_score": 0.0024955108945753615,
+      "mean_train_score": 0.4938071410249247,
+      "params": {
+        "logistic__C": 0.0013397634743642565,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 48,
+      "mean_cv_score": 0.49172102082385916,
+      "std_cv_score": 0.005889076102230016,
+      "mean_train_score": 0.4931448052975599,
+      "params": {
+        "logistic__C": 0.0034950779918138885,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 49,
+      "mean_cv_score": 0.47542761219455487,
+      "std_cv_score": 0.009069253043153902,
+      "mean_train_score": 0.4791363289274071,
+      "params": {
+        "logistic__C": 0.013342127341496115,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 50,
+      "mean_cv_score": 0.46549235561651503,
+      "std_cv_score": 0.002826679013366683,
+      "mean_train_score": 0.46892527684132446,
+      "params": {
+        "logistic__C": 0.001025631990917613,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 51,
+      "mean_cv_score": 0.4600610634337361,
+      "std_cv_score": 0.007338113308185626,
+      "mean_train_score": 0.4632953738051648,
+      "params": {
+        "logistic__C": 0.008830712816436074,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 52,
+      "mean_cv_score": 0.415993686992387,
+      "std_cv_score": 0.004137997367284624,
+      "mean_train_score": 0.41639074828421896,
+      "params": {
+        "logistic__C": 0.00022908021253208055,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 53,
+      "mean_cv_score": 0.3963883377030147,
+      "std_cv_score": 0.004067193175116965,
+      "mean_train_score": 0.398275767616465,
+      "params": {
+        "logistic__C": 0.00014289399579220754,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 54,
+      "mean_cv_score": 0.3905155054232303,
+      "std_cv_score": 0.0032967516951879472,
+      "mean_train_score": 0.39203871588059763,
+      "params": {
+        "logistic__C": 0.00011870835001421197,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l2"
+      }
+    },
+    {
+      "rank": 55,
+      "mean_cv_score": 0.38521701451085155,
+      "std_cv_score": 0.005786386091786982,
+      "mean_train_score": 0.38776653412311457,
+      "params": {
+        "logistic__C": 0.0022405987925606156,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 56,
+      "mean_cv_score": 0.36062170842112906,
+      "std_cv_score": 6.915182651806741e-05,
+      "mean_train_score": 0.3606217154330705,
+      "params": {
+        "logistic__C": 0.00018160701718246332,
+        "logistic__class_weight": null,
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 57,
+      "mean_cv_score": 0.34591794747316407,
+      "std_cv_score": 0.0029396452318266467,
+      "mean_train_score": 0.3478716963207525,
+      "params": {
+        "logistic__C": 0.001336781758036432,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 58,
+      "mean_cv_score": 0.14770586609619538,
+      "std_cv_score": 0.09253017426653007,
+      "mean_train_score": 0.14591238501542356,
+      "params": {
+        "logistic__C": 0.00037740973045087827,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 59,
+      "mean_cv_score": 0.0949407034480271,
+      "std_cv_score": 0.13306741878033568,
+      "mean_train_score": 0.09503331313432309,
+      "params": {
+        "logistic__C": 0.00011232370653817587,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    },
+    {
+      "rank": 60,
+      "mean_cv_score": 0.023666886491128792,
+      "std_cv_score": 0.009087773785506443,
+      "mean_train_score": 0.02375608391525901,
+      "params": {
+        "logistic__C": 0.00014513449139925586,
+        "logistic__class_weight": "balanced",
+        "logistic__penalty": "l1"
+      }
+    }
+  ]
+}

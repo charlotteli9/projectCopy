@@ -1,0 +1,5 @@
+input_dim: 64
+lr: 1.0e-05
+num_classes: 7
+temperature: 1.5
+weight_decay: 0.5
