@@ -1,10 +1,8 @@
 """
-model/logistic_regression.py
 
 Multinomial Logistic Regression classifier for the temperature bucket problem.
 Uses the same training_data.jsonl and train/val/test split as train.py.
 
-Run: python logistic_regression.py
 """
 
 import json
