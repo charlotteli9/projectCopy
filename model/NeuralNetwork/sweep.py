@@ -1,10 +1,7 @@
 """
-model/sweep.py
-
 Grid search over hyperparameters, importing model and data from train.py.
 Results are saved incrementally to sweep_results.jsonl.
 
-Run: python sweep.py
 """
 
 import json
