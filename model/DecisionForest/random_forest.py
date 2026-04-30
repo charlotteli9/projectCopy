@@ -1,13 +1,10 @@
 """
-model/random_forest.py
-
 Random Forest classifier for the temperature bucket distribution problem.
 Uses the same training_data.jsonl and train/val/test split as train.py.
 
 The model predicts the most likely bucket (classification), and also outputs
 class probabilities for NLL loss comparison against the neural network.
 
-Run: python random_forest.py
 """
 
 import json
