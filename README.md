@@ -10,3 +10,24 @@ Prediction outputs:
 - Decision Tree: decision_checkpoints, decision_plots
 - Logistic Regression: logistic_checkpoints, logistic_plots 
 - Linear Regression: regression_checkpoints, regression_plots
+
+Course Topics Applied:
+- Polars: Data pre-processing
+- DuckDB SQL: Data pre-processing
+- Record Linking: Merging the Polymarket pricing data to the most recent forecast data
+- Unsupervised Learning: PCA in the EDA
+- Supervised Learning: Random Forest, Logistic Regression, Pytorch NN
+- Joins: Merging Polymarket/weather data, snapping Polymarket price history to 15 minute grid
+- Hyperparameter tuning: brute-force used in all models
+
+Concepts with Justifications: 
+- Ensemble Models: 
+  - Random Forest Model
+- Why: Reduce overfitting/improve generalization in comparison to a single decision tree
+  - Hyperparameter Tuning:
+- Brute-force over reasonable values (as discussed in class)
+  - Why: Initial models performed poorly. Retraining on new parameters was fast and inexpensive. With better parameters, performance improve drastically
+- Visualization Packages:
+    - Plotly used in the Dashboard code in order to create the graphs
+
+
