@@ -1,8 +1,20 @@
+"""
+PyTorch Lightning training for the temperature bucket distribution model.
+
+Architecture:
+    Input (64) → Linear(64, 64) → ReLU → Linear(64, 32) → ReLU → Linear(32, 7)
+
+Loss:    Cross-entropy against one-hot true bucket
+Split:   Train: Jan 22 – Sep 30 2025
+         Val:   Oct 1  – Nov 30 2025
+         Test:  Dec 1  2025 – Apr 13 2026
+"""
+
 import json
 from pathlib import Path
 
 import matplotlib
-matplotlib.use("Agg")  # non-interactive backend — saves to file without a display
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import torch
 import torch.nn as nn
@@ -23,24 +35,23 @@ pl.seed_everything(SEED, workers=True)
 # ---------------------------------------------------------------------------
 
 TRAINING_DATA_PATH = Path("data/processed/training_data.jsonl")
-CHECKPOINT_DIR = Path("nn_checkpoints")
-PLOT_DIR = Path("nn_plots")
-PLOT_EVERY = 10    # save a loss curve every N epochs
+CHECKPOINT_DIR     = Path("nn_checkpoints")
+PLOT_DIR           = Path("nn_plots")
+PLOT_EVERY         = 10
 
 TRAIN_END = "2025-09-30"
 VAL_END   = "2025-11-30"
-# Everything after VAL_END is test
 
 # ---------------------------------------------------------------------------
 # Hyperparameters
 # ---------------------------------------------------------------------------
 
 BATCH_SIZE    = 128
-MAX_EPOCHS    = 139
-LEARNING_RATE = 1e-05
-WEIGHT_DECAY  = 0.5
-ES_PATIENCE   = 20     # early stopping patience in epochs
-TEMPERATURE   = 1.5    # softmax temperature — <1 sharpens, >1 flattens distribution
+MAX_EPOCHS    = 200
+LEARNING_RATE = 1e-5
+WEIGHT_DECAY  = 0.7
+ES_PATIENCE   = 20 
+TEMPERATURE   = 1.5
 
 # ---------------------------------------------------------------------------
 # Dataset
@@ -63,9 +74,9 @@ def build_input_vector(row: dict) -> torch.Tensor:
     Total: 7+24+24+1+1+1+1+1+4 = 64
     """
     vec = (
-        row["prices"]           +   # 7
-        row["hourly_temp"]      +   # 24
-        row["hourly_precip"]    +   # 24
+        row["prices"]           +   
+        row["hourly_temp"]      +   
+        row["hourly_precip"]    +  
         [row["forecast_max_temp_c"],
          row["forecast_min_temp_c"],
          row["hours_to_resolution"],
@@ -74,7 +85,7 @@ def build_input_vector(row: dict) -> torch.Tensor:
          float(row["q1"]),
          float(row["q2"]),
          float(row["q3"]),
-         float(row["q4"])]         # 9
+         float(row["q4"])]        
     )
     assert len(vec) == 64, f"Expected 64 features, got {len(vec)}"
     return torch.tensor(vec, dtype=torch.float32)
@@ -113,6 +124,7 @@ def load_and_split() -> tuple[list[dict], list[dict], list[dict]]:
         else:
             test.append(row)
 
+    print(f"Split sizes — train: {len(train):,}  val: {len(val):,}  test: {len(test):,}")
     return train, val, test
 
 
@@ -177,15 +189,13 @@ class BucketModel(pl.LightningModule):
         )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
+        """Returns probability distribution over 7 buckets."""
         logits = self.net(x)
         return F.softmax(logits / self.hparams.temperature, dim=-1)
 
     def _step(self, batch, stage: str) -> torch.Tensor:
         x, y       = batch
         logits     = self.net(x)
-        # Use log_softmax + nll_loss for numerical stability —
-        # equivalent to cross_entropy but works correctly since
-        # forward() returns probabilities, not raw logits.
         log_probs  = F.log_softmax(logits / self.hparams.temperature, dim=-1)
         loss       = F.nll_loss(log_probs, y)
         acc        = (log_probs.argmax(dim=1) == y).float().mean()
@@ -261,6 +271,7 @@ class LossPlotCallback(Callback):
         fname = "loss_final.png" if final else f"loss_epoch_{epoch:03d}.png"
         fig.savefig(PLOT_DIR / fname, dpi=120, bbox_inches="tight")
         plt.close(fig)
+        print(f"  [plot] saved → {PLOT_DIR / fname}")
 
 
 # ---------------------------------------------------------------------------
@@ -297,7 +308,11 @@ def main():
         enable_progress_bar=True,
     )
 
+    print(f"\nModel parameters: "
+          f"{sum(p.numel() for p in model.parameters()):,}")
     trainer.fit(model, dm)
+
+    print("\nEvaluating on test set...")
     trainer.test(model, dm, ckpt_path="best")
 
 

@@ -1,8 +1,10 @@
 """
+model/sweep.py
+
 Grid search over hyperparameters, importing model and data from train.py.
 Results are saved incrementally to sweep_results.jsonl.
 
-Run: python feature_extraction.py
+Run: python sweep.py
 """
 
 import json
@@ -12,7 +14,7 @@ from pathlib import Path
 import pytorch_lightning as pl
 from pytorch_lightning.callbacks import EarlyStopping
 
-from train import (
+from model.NeuralNetwork.train import (
     BucketDataModule,
     BucketModel,
     SEED,
@@ -25,9 +27,9 @@ from train import (
 # ---------------------------------------------------------------------------
 
 GRID = {
-    "lr":           [1e-3, 1e-4, 1e-5],
-    "weight_decay": [0.1, 0.3, 0.5],
-    "temperature":  [1.0, 1.5, 2.0],
+    "lr":           [1e-4, 1e-5],
+    "weight_decay": [0.3, 0.5, 0.7],
+    "temperature":  [0.5, 1.0, 1.5],
 }
 
 RESULTS_PATH = Path("sweep_results.jsonl")
@@ -100,7 +102,7 @@ def run_sweep():
         with open(RESULTS_PATH, "a") as f:
             f.write(json.dumps(result) + "\n")
 
-        print(f"val_loss={val_loss_f:.4f}, "
+        print(f"         → val_loss={val_loss_f:.4f}, "
               f"val_acc={val_acc_f:.3f}, "
               f"epochs={epochs_run}")
 
